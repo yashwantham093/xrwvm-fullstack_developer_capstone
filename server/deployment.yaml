@@ -21,7 +21,7 @@ spec:
     spec:
       containers:
         # Replace YOUR_SN_NAMESPACE with your own (Task 8, Step 4)
-        - image: us.icr.io/YOUR_SN_NAMESPACE/dealership:latest
+        - image: us.icr.io/sn-labs-yashwantham0/dealership:latest
           imagePullPolicy: Always
           name: dealership
           ports:
